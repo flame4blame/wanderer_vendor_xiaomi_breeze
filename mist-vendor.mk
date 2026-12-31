@@ -692,6 +692,7 @@ PRODUCT_PACKAGES += \
     libqll10 \
     libqllengine \
     libqshcamera \
+    libspcom \
     libspukeymintdeviceutils \
     libspukeymintutils \
     libswregistrationalgo \
